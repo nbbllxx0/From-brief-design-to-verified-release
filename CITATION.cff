@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or these records, please cite the paper below."
 title: "From topology-optimization brief to solver-checked release: separating intent, admissibility and acceptance knowledge for language agents"
 type: software
-version: 0.0.1
+version: 1.0.0
+date-released: "2026-12-02"
 authors:
   - family-names: Yang
     given-names: Shaoliang
